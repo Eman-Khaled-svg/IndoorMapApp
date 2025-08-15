@@ -1,0 +1,41 @@
+name: indoor_map_app
+description: A Flutter application with Google Maps and routing.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations: # لدعم اللغات
+    sdk: flutter
+  
+  # الحزم المطلوبة للخريطة والمسارات
+  google_maps_flutter: ^2.5.0
+  geolocator: ^14.0.2
+  flutter_polyline_points: ^3.0.1
+  flutter_dotenv: ^5.1.0
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # حزم أساسية
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - .env
+    - assets/images/
+
+
+    
